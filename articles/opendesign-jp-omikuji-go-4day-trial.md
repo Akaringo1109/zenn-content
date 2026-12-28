@@ -3,7 +3,7 @@ title: "OpenDesignのAIおみくじは残高$0のままGoプランのAPIまで�
 emoji: "⛩️"
 type: "tech"
 topics: ["opendesign", "deepseek", "kimi", "ai", "codingagent"]
-published: true
+published: false
 published_at: 2026-12-28 09:00
 publication_name: "trellis"
 ---
