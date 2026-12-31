@@ -3,7 +3,7 @@ title: "Theo が公開したエージェント専用 OS の t3os を、X の投�
 emoji: "🖥️"
 type: "tech"
 topics: ["t3os", "aiagent", "ubuntu", "t3code", "claudecode"]
-published: true
+published: false
 published_at: 2026-12-31 09:00
 publication_name: "trellis"
 ---
