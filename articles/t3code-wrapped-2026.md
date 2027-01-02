@@ -3,8 +3,8 @@ title: "T3 Code の Wrapped 2026 で、私のエージェント活用は上位 7
 emoji: "🎁"
 type: "tech"
 topics: ["t3code", "aiagent", "claudecode", "opencode"]
-published: false
-published_at: 2027-01-01 09:00
+published: true
+published_at: 2027-01-02 09:00
 publication_name: "trellis"
 ---
 
